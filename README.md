@@ -4,7 +4,7 @@
 
 ## Hi, I'm Alen Villamarin / Hola, soy Alen Villamarin
 
-**Software Engineering Student | Full-Stack & AI Systems Developer**
+**Software Engineering Student | Full-Stack & AI Systems Developer**<br>
 **Estudiante de Ingeniería de Software | Desarrollador Full-Stack y Sistemas con IA**
 
 - **EN:** Focused on building full-stack web applications, REST/microservices APIs, SQL databases, and deterministic AI tooling with clean architecture.
